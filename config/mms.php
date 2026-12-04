@@ -166,6 +166,7 @@ return [
             'full' => 'Full',
             'mixed' => 'Mixed',
             'metadata' => 'Metadata',
+            'none' => 'None'
         ],
     ],
 ];
